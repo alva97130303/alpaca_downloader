@@ -1,0 +1,23 @@
+logs
+*.log
+*.parquet
+*.csv
+*.zip
+*.png
+*.txt
+
+# macOS 隱藏檔案
+.DS_Store
+
+# IDE或編輯器相關檔案
+.vscode/
+.idea/
+
+# 環境設定檔（例如.env、secrets檔案）
+.env
+.env.local
+.env.*.local
+secrets.*
+
+# python環境目錄
+__pycache__/
